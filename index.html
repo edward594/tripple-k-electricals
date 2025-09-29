@@ -1,0 +1,1795 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triple K Electricals - Professional Electrical Services in Nyahururu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Base Styles */
+        :root {
+            --primary: #FF6B00;
+            --secondary: #003366;
+            --accent: #FFD700;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --text: #333333;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--light);
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            margin-bottom: 1rem;
+            color: var(--secondary);
+        }
+        
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+        
+        ul {
+            list-style: none;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .btn:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        section {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--accent);
+            margin: 15px auto 0;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo img {
+            height: 50px;
+            margin-right: 10px;
+        }
+        
+        .logo h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0;
+            color: var(--secondary);
+        }
+        
+        .logo span {
+            color: var(--primary);
+        }
+        
+        .nav-menu {
+            display: flex;
+        }
+        
+        .nav-menu li {
+            margin-left: 30px;
+            position: relative;
+        }
+        
+        .nav-menu a {
+            font-weight: 500;
+            padding: 5px 0;
+        }
+        
+        .nav-menu a:hover {
+            color: var(--primary);
+        }
+        
+        .dropdown {
+            position: relative;
+        }
+        
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: white;
+            min-width: 200px;
+            box-shadow: var(--shadow);
+            border-radius: 4px;
+            z-index: 1;
+            top: 100%;
+            left: 0;
+        }
+        
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        
+        .dropdown-content a {
+            display: block;
+            padding: 12px 16px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .dropdown-content a:hover {
+            background-color: #f5f5f5;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: white;
+            margin-top: 80px;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+        
+        .quote-container {
+            margin: 30px 0;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            border-left: 4px solid var(--accent);
+        }
+        
+        .quote {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .quote-author {
+            text-align: right;
+            font-weight: 500;
+        }
+        
+        /* About Section */
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+        }
+        
+        .about-text {
+            flex: 1;
+        }
+        
+        .about-image {
+            flex: 1;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        /* Flip Cards */
+        .flip-card {
+            background-color: transparent;
+            width: 100%;
+            height: 300px;
+            perspective: 1000px;
+            margin-bottom: 30px;
+        }
+        
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+        
+        .flip-card:hover .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+        
+        .flip-card-front {
+            background-color: white;
+            color: var(--text);
+        }
+        
+        .flip-card-back {
+            background-color: var(--primary);
+            color: white;
+            transform: rotateY(180deg);
+        }
+        
+        /* Team Section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .team-member {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+        
+        .member-image {
+            height: 300px;
+            overflow: hidden;
+        }
+        
+        .member-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .team-member:hover .member-image img {
+            transform: scale(1.1);
+        }
+        
+        .member-info {
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .member-info h3 {
+            margin-bottom: 5px;
+        }
+        
+        .member-info p {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        
+        .member-contact {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .member-contact a {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        
+        .member-contact a:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        /* Gallery Section */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+        }
+        
+        .gallery-item {
+            height: 250px;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: var(--transition);
+        }
+        
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+        
+        /* Contact Section */
+        .contact-container {
+            display: flex;
+            gap: 50px;
+        }
+        
+        .contact-info {
+            flex: 1;
+        }
+        
+        .contact-form {
+            flex: 1;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        textarea.form-control {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .file-upload {
+            position: relative;
+            overflow: hidden;
+            display: inline-block;
+        }
+        
+        .file-upload input[type="file"] {
+            position: absolute;
+            left: 0;
+            top: 0;
+            opacity: 0;
+            cursor: pointer;
+            width: 100%;
+            height: 100%;
+        }
+        
+        /* Newsletter Section */
+        .newsletter {
+            background-color: var(--secondary);
+            color: white;
+            text-align: center;
+        }
+        
+        .newsletter h2 {
+            color: white;
+        }
+        
+        .newsletter-form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+        }
+        
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 4px 0 0 4px;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .newsletter-form button {
+            border-radius: 0 4px 4px 0;
+        }
+        
+        /* FAQ Section */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 15px;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .faq-question {
+            padding: 15px 20px;
+            background-color: white;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+        }
+        
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: var(--transition);
+            background-color: #f9f9f9;
+        }
+        
+        .faq-item.active .faq-answer {
+            padding: 20px;
+            max-height: 500px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--secondary);
+            color: white;
+            padding: 60px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            color: white;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 2px;
+            background-color: var(--accent);
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a:hover {
+            color: var(--accent);
+            padding-left: 5px;
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        
+        .social-icons a:hover {
+            background-color: var(--accent);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+        }
+        
+        /* Floating Icons */
+        .floating-icons {
+            position: fixed;
+            left: 20px;
+            bottom: 20px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .floating-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+        
+        .floating-icon:hover {
+            transform: scale(1.1);
+        }
+        
+        .whatsapp {
+            background-color: #25D366;
+        }
+        
+        .phone {
+            background-color: var(--primary);
+        }
+        
+        .messenger {
+            background-color: #0084FF;
+        }
+        
+        /* Chatbot */
+        .chatbot-container {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            width: 350px;
+            height: 450px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            display: none;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        
+        .chatbot-header {
+            background-color: var(--primary);
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .chatbot-close {
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+        
+        .chatbot-messages {
+            flex: 1;
+            padding: 15px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .message {
+            padding: 10px 15px;
+            border-radius: 18px;
+            max-width: 80%;
+            word-wrap: break-word;
+        }
+        
+        .bot-message {
+            background-color: #f1f1f1;
+            align-self: flex-start;
+            border-bottom-left-radius: 5px;
+        }
+        
+        .user-message {
+            background-color: var(--primary);
+            color: white;
+            align-self: flex-end;
+            border-bottom-right-radius: 5px;
+        }
+        
+        .chatbot-input {
+            display: flex;
+            padding: 10px;
+            border-top: 1px solid #eee;
+        }
+        
+        .chatbot-input input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 20px;
+            outline: none;
+        }
+        
+        .chatbot-input button {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            margin-left: 10px;
+            cursor: pointer;
+        }
+        
+        .chatbot-toggle {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: var(--primary);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: var(--shadow);
+            cursor: pointer;
+            z-index: 1001;
+            transition: var(--transition);
+        }
+        
+        .chatbot-toggle:hover {
+            transform: scale(1.1);
+        }
+        
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            overflow-y: auto;
+        }
+        
+        .modal-content {
+            background-color: white;
+            margin: 50px auto;
+            padding: 30px;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 800px;
+            position: relative;
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--text);
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .about-content, .contact-container {
+                flex-direction: column;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .newsletter-form {
+                flex-direction: column;
+            }
+            
+            .newsletter-form input {
+                border-radius: 4px;
+                margin-bottom: 10px;
+            }
+            
+            .newsletter-form button {
+                border-radius: 4px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: white;
+                flex-direction: column;
+                align-items: center;
+                padding-top: 50px;
+                transition: var(--transition);
+            }
+            
+            .nav-menu.active {
+                left: 0;
+            }
+            
+            .nav-menu li {
+                margin: 15px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .dropdown-content {
+                position: static;
+                box-shadow: none;
+                display: none;
+                background-color: #f9f9f9;
+                border-radius: 0;
+            }
+            
+            .dropdown:hover .dropdown-content {
+                display: none;
+            }
+            
+            .dropdown.active .dropdown-content {
+                display: block;
+            }
+            
+            .chatbot-container {
+                width: 300px;
+                height: 400px;
+            }
+            
+            .floating-icons {
+                left: 10px;
+                bottom: 10px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            section {
+                padding: 60px 0;
+            }
+            
+            .chatbot-container {
+                width: calc(100% - 40px);
+                right: 20px;
+                left: 20px;
+            }
+            
+            .floating-icon {
+                width: 45px;
+                height: 45px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="https://via.placeholder.com/50x50/FF6B00/ffffff?text=TK" alt="Triple K Electricals Logo">
+                <h1>Triple <span>K</span> Electricals</h1>
+            </div>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li class="dropdown">
+                    <a href="#services">Services <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-content">
+                        <a href="#electrical-repair">Electrical Repair</a>
+                        <a href="#maintenance">Maintenance</a>
+                        <a href="#electric-fence">Electric Fence</a>
+                        <a href="#lights-installation">Lights Installation</a>
+                        <a href="#cctv-installation">CCTV Installation</a>
+                        <a href="#tokens">Tokens</a>
+                        <a href="#quotation">Quotation</a>
+                    </div>
+                </li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Professional Electrical Services in Nyahururu</h1>
+                <p>Reliable electrical solutions for residential, commercial, and industrial clients. 24/7 emergency services available.</p>
+                
+                <div class="quote-container">
+                    <div class="quote" id="dynamic-quote">"Powering your world with safety and efficiency"</div>
+                    <div class="quote-author" id="quote-author">- Triple K Electricals</div>
+                </div>
+                
+                <a href="#contact" class="btn">Request a Quote</a>
+                <a href="#services" class="btn btn-outline" style="margin-left: 15px;">Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Triple K Electricals is a premier electrical services company based in Nyahururu, Kenya. With over 10 years of experience in the industry, we have built a reputation for excellence, reliability, and professionalism.</p>
+                    <p>Our team of certified electricians specializes in a wide range of electrical services including repairs, maintenance, installations, and emergency services. We are committed to delivering high-quality workmanship and ensuring the safety of our clients and their properties.</p>
+                    <p>At Triple K Electricals, we understand the importance of reliable electrical systems for both residential and commercial properties. That's why we use only the highest quality materials and adhere to the strictest safety standards in all our projects.</p>
+                    <p>Whether you need routine maintenance, emergency repairs, or a complete electrical installation, you can count on Triple K Electricals to get the job done right the first time.</p>
+                    <a href="#contact" class="btn" style="margin-top: 20px;">Contact Us</a>
+                    <a href="#" class="btn btn-outline" style="margin-top: 20px; margin-left: 15px;" id="privacyBtn">Privacy Policy</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Electrical Work">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Electrical Repair</h3>
+                    <p>Comprehensive electrical repair services for homes and businesses. We fix faults, shorts, and other electrical issues efficiently.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Maintenance</h3>
+                    <p>Regular electrical maintenance to ensure your systems are running safely and efficiently. Prevent issues before they occur.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Electric Fence</h3>
+                    <p>Professional installation and maintenance of electric fence systems for enhanced security of your property.</p>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3>Lights Installation</h3>
+                            <p>Click to learn more about our lighting services</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Lights Installation</h3>
+                            <p>We install indoor and outdoor lighting systems, including energy-efficient LED solutions, decorative lighting, and security lighting.</p>
+                            <a href="#contact" class="btn btn-outline" style="margin-top: 20px; color: white; border-color: white;">Get Quote</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>CCTV Installation</h3>
+                    <p>Professional installation of CCTV systems for home and business security. We provide high-quality cameras and monitoring solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Tokens</h3>
+                    <p>Convenient token services for prepaid electricity meters. We make it easy to keep your power running.</p>
+                </div>
+                <div class="flip-card">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <h3>Quotation Services</h3>
+                            <p>Click to learn more about our quotation process</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Free Quotations</h3>
+                            <p>We provide detailed, free quotations for all electrical projects. Transparent pricing with no hidden costs.</p>
+                            <a href="#contact" class="btn btn-outline" style="margin-top: 20px; color: white; border-color: white;">Request Quote</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <h2 class="section-title">Our Team</h2>
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Kamau Karanja">
+                    </div>
+                    <div class="member-info">
+                        <h3>Kamau Karanja</h3>
+                        <p>Lead Electrician</p>
+                        <div class="member-contact">
+                            <a href="mailto:kelvinkaranja@gmail.com"><i class="fas fa-envelope"></i></a>
+                            <a href="tel:+254746565179"><i class="fas fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 2 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Wanjiku Mwangi">
+                    </div>
+                    <div class="member-info">
+                        <h3>Wanjiku Mwangi</h3>
+                        <p>Electrical Engineer</p>
+                        <div class="member-contact">
+                            <a href="mailto:tripplekelectricals@gmail.com"><i class="fas fa-envelope"></i></a>
+                            <a href="tel:+254746565179"><i class="fas fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 3 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="John Smith">
+                    </div>
+                    <div class="member-info">
+                        <h3>John Smith</h3>
+                        <p>Project Manager</p>
+                        <div class="member-contact">
+                            <a href="mailto:tripplekelectricals@gmail.com"><i class="fas fa-envelope"></i></a>
+                            <a href="tel:+254746565179"><i class="fas fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 4 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Nyambura Kariuki">
+                    </div>
+                    <div class="member-info">
+                        <h3>Nyambura Kariuki</h3>
+                        <p>CCTV Specialist</p>
+                        <div class="member-contact">
+                            <a href="mailto:tripplekelectricals@gmail.com"><i class="fas fa-envelope"></i></a>
+                            <a href="tel:+254746565179"><i class="fas fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 5 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="James Wilson">
+                    </div>
+                    <div class="member-info">
+                        <h3>James Wilson</h3>
+                        <p>Safety Officer</p>
+                        <div class="member-contact">
+                            <a href="mailto:tripplekelectricals@gmail.com"><i class="fas fa-envelope"></i></a>
+                            <a href="tel:+254746565179"><i class="fas fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 6 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1534751516642-a1af1ef26a56?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Muthoni Kamau">
+                    </div>
+                    <div class="member-info">
+                        <h3>Muthoni Kamau</h3>
+                        <p>Fence Installation Expert</p>
+                        <div class="member-contact">
+                            <a href="mailto:tripplekelectricals@gmail.com"><i class="fas fa-envelope"></i></a>
+                            <a href="tel:+254746565179"><i class="fas fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 7 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Amina Hassan">
+                    </div>
+                    <div class="member-info">
+                        <h3>Amina Hassan</h3>
+                        <p>Customer Service Manager</p>
+                        <div class="member-contact">
+                            <a href="mailto:tripplekelectricals@gmail.com"><i class="fas fa-envelope"></i></a>
+                            <a href="tel:+254746565179"><i class="fas fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 8 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="David Ochieng">
+                    </div>
+                    <div class="member-info">
+                        <h3>David Ochieng</h3>
+                        <p>Maintenance Technician</p>
+                        <div class="member-contact">
+                            <a href="mailto:tripplekelectricals@gmail.com"><i class="fas fa-envelope"></i></a>
+                            <a href="tel:+254746565179"><i class="fas fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Team Member 9 -->
+                <div class="team-member">
+                    <div class="member-image">
+                        <img src="https://images.unsplash.com/photo-1519244703995-f4e0f30006d5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Sarah Johnson">
+                    </div>
+                    <div class="member-info">
+                        <h3>Sarah Johnson</h3>
+                        <p>Lighting Designer</p>
+                        <div class="member-contact">
+                            <a href="mailto:tripplekelectricals@gmail.com"><i class="fas fa-envelope"></i></a>
+                            <a href="tel:+254746565179"><i class="fas fa-phone"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Our Work</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Electrical Installation">
+                    <div class="gallery-overlay">
+                        <h3>Commercial Installation</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Residential Wiring">
+                    <div class="gallery-overlay">
+                        <h3>Residential Wiring</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25856cd8d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="CCTV Installation">
+                    <div class="gallery-overlay">
+                        <h3>CCTV Installation</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-9733a7d4cd10?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Electric Fence">
+                    <div class="gallery-overlay">
+                        <h3>Electric Fence</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-9733a7d4cd10?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Lighting Design">
+                    <div class="gallery-overlay">
+                        <h3>Lighting Design</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1558618666-9733a7d4cd10?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Hotel Lighting">
+                    <div class="gallery-overlay">
+                        <h3>Hotel Lighting</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="video-section">
+        <div class="container">
+            <h2 class="section-title">See Our Work in Action</h2>
+            <div style="max-width: 800px; margin: 0 auto; border-radius: 8px; overflow: hidden; box-shadow: var(--shadow);">
+                <!-- In a real implementation, you would embed a YouTube or Vimeo video here -->
+                <div style="height: 450px; background-color: #e9e9e9; display: flex; align-items: center; justify-content: center;">
+                    <p>Video Showcase Would Appear Here</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                    
+                    <div style="margin: 30px 0;">
+                        <h4>Our Office</h4>
+                        <p><i class="fas fa-map-marker-alt"></i> Nyahururu CBD, Kenya</p>
+                        <p><i class="fas fa-phone"></i> +254 746 565 179</p>
+                        <p><i class="fas fa-envelope"></i> kelvinkaranja@gmail.com</p>
+                        <p><i class="fas fa-envelope"></i> tripplekelectricals@gmail.com</p>
+                    </div>
+                    
+                    <div>
+                        <h4>Business Hours</h4>
+                        <p>Monday - Friday: 8:00 AM - 6:00 PM</p>
+                        <p>Saturday: 9:00 AM - 4:00 PM</p>
+                        <p>Emergency Services: 24/7</p>
+                    </div>
+                    
+                    <div style="margin-top: 30px;">
+                        <a href="javascript:void(0)" class="btn" id="termsBtn">Terms & Conditions</a>
+                        <a href="docs/job-application-form.docx" class="btn btn-outline" style="margin-left: 10px;" download>Download Job Form</a>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" class="form-control" required>
+                                <option value="">Select a service</option>
+                                <option value="repair">Electrical Repair</option>
+                                <option value="maintenance">Maintenance</option>
+                                <option value="fence">Electric Fence</option>
+                                <option value="lights">Lights Installation</option>
+                                <option value="cctv">CCTV Installation</option>
+                                <option value="tokens">Tokens</option>
+                                <option value="quotation">Quotation</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Upload File (Optional)</label>
+                            <div class="file-upload btn btn-outline">
+                                <span><i class="fas fa-cloud-upload-alt"></i> Choose File</span>
+                                <input type="file" id="file">
+                            </div>
+                            <span id="file-name" style="margin-left: 10px;">No file chosen</span>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2 class="section-title">Subscribe to Our Newsletter</h2>
+            <p>Stay updated with our latest services, promotions, and electrical safety tips.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How quickly can you respond to emergency electrical issues?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer 24/7 emergency services and typically respond within 1-2 hours for urgent electrical issues in the Nyahururu area.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you offer free quotations?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, we provide free, no-obligation quotations for all our electrical services. Contact us with details of your project for a customized quote.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Are your electricians certified and insured?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All our electricians are fully certified, licensed, and insured. We prioritize safety and adhere to all Kenyan electrical regulations and standards.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What areas do you serve?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>While based in Nyahururu, we serve clients throughout the larger Laikipia region and can accommodate projects in neighboring counties as well.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map">
+        <div class="container">
+            <h2 class="section-title">Find Us in Nyahururu</h2>
+            <div style="height: 400px; background-color: #f5f5f5; border-radius: 8px; overflow: hidden;">
+                <!-- In a real implementation, you would embed a Google Map here -->
+                <div style="height: 100%; display: flex; align-items: center; justify-content: center; background-color: #e9e9e9;">
+                    <p><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4684.582547776022!2d36.352337439281186!3d0.027298067709455694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x178763be4e5dcb1b%3A0x462f1d0ccb0352e3!2sNyahururu!5e0!3m2!1sen!2ske!4v1759143515967!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Triple K Electricals</h3>
+                    <p>Professional electrical services in Nyahururu and beyond. Your trusted partner for all electrical needs.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#electrical-repair">Electrical Repair</a></li>
+                        <li><a href="#maintenance">Maintenance</a></li>
+                        <li><a href="#electric-fence">Electric Fence</a></li>
+                        <li><a href="#lights-installation">Lights Installation</a></li>
+                        <li><a href="#cctv-installation">CCTV Installation</a></li>
+                        <li><a href="#tokens">Tokens</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> Nyahururu CBD, Kenya</li>
+                        <li><i class="fas fa-phone"></i> +254 746 565 179</li>
+                        <li><i class="fas fa-envelope"></i> kelvinkaranja@gmail.com</li>
+                        <li><i class="fas fa-envelope"></i> tripplekelectricals@gmail.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 6:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Triple K Electricals. All Rights Reserved. | <a href="#" style="color: var(--accent);" id="footerPrivacyBtn">Privacy Policy</a> | <a href="#" style="color: var(--accent);" id="footerTermsBtn">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Icons -->
+    <div class="floating-icons">
+        <a href="https://wa.me/254746565179" class="floating-icon whatsapp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:+254746565179" class="floating-icon phone">
+            <i class="fas fa-phone"></i>
+        </a>
+        <a href="https://m.me/yourmessengerlink" class="floating-icon messenger">
+            <i class="fab fa-facebook-messenger"></i>
+        </a>
+    </div>
+
+    <!-- Chatbot -->
+    <div class="chatbot-container" id="chatbot">
+        <div class="chatbot-header">
+            <h3>Triple K Assistant</h3>
+            <span class="chatbot-close"><i class="fas fa-times"></i></span>
+        </div>
+        <div class="chatbot-messages" id="chatbotMessages">
+            <div class="message bot-message">
+                Hello! I'm the Triple K Electricals assistant. How can I help you today?
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Type your message...">
+            <button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+    
+    <div class="chatbot-toggle" id="chatbotToggle">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <!-- Terms & Conditions Modal -->
+    <div class="modal" id="termsModal">
+        <div class="modal-content">
+            <span class="modal-close" id="termsClose">&times;</span>
+            <h2>Terms and Conditions</h2>
+            <div id="termsContent">
+                <h3>1. Services Provided</h3>
+                <p>Triple K Electricals provides electrical services including but not limited to repairs, maintenance, installations, and emergency services.</p>
+                
+                <h3>2. Pricing and Payments</h3>
+                <p>All prices are quoted in Kenyan Shillings. Payment is due upon completion of work unless otherwise arranged. We accept cash, M-Pesa, and bank transfers.</p>
+                
+                <h3>3. Warranty</h3>
+                <p>We provide a 90-day warranty on all labor and a manufacturer's warranty on all parts and materials used.</p>
+                
+                <h3>4. Liability</h3>
+                <p>Triple K Electricals carries comprehensive insurance coverage. We are liable for any damages caused by our negligence during service provision.</p>
+                
+                <h3>5. Cancellation Policy</h3>
+                <p>Cancellations must be made at least 24 hours in advance to avoid cancellation fees. Emergency service cancellations may incur a fee if cancelled after dispatch.</p>
+                
+                <h3>6. Safety</h3>
+                <p>Our technicians follow all safety protocols and regulations. Clients must provide a safe working environment for our staff.</p>
+                
+                <h3>7. Governing Law</h3>
+                <p>These terms are governed by the laws of Kenya. Any disputes will be settled in the courts of Nyahururu.</p>
+            </div>
+            <button class="btn" onclick="window.print()" style="margin-top: 20px;">Print Terms</button>
+        </div>
+    </div>
+
+    <!-- Privacy Policy Modal -->
+    <div class="modal" id="privacyModal">
+        <div class="modal-content">
+            <span class="modal-close" id="privacyClose">&times;</span>
+            <h2>Privacy Policy</h2>
+            <div id="privacyContent">
+                <h3>1. Information We Collect</h3>
+                <p>We collect personal information that you provide to us directly, such as your name, email address, phone number, and address when you request our services.</p>
+                
+                <h3>2. How We Use Your Information</h3>
+                <p>We use your information to provide and improve our services, communicate with you, and for marketing purposes with your consent.</p>
+                
+                <h3>3. Information Sharing</h3>
+                <p>We do not sell or rent your personal information to third parties. We may share information with service providers who assist us in our operations.</p>
+                
+                <h3>4. Data Security</h3>
+                <p>We implement appropriate security measures to protect your personal information from unauthorized access, alteration, or disclosure.</p>
+                
+                <h3>5. Your Rights</h3>
+                <p>You have the right to access, correct, or delete your personal information. You may also opt-out of marketing communications at any time.</p>
+                
+                <h3>6. Cookies</h3>
+                <p>Our website may use cookies to enhance your browsing experience. You can disable cookies in your browser settings.</p>
+                
+                <h3>7. Changes to This Policy</h3>
+                <p>We may update this privacy policy from time to time. We will notify you of any significant changes.</p>
+            </div>
+            <button class="btn" onclick="window.print()" style="margin-top: 20px;">Print Policy</button>
+        </div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="backgroundAudio" loop>
+        <source src="https://www.soundjay.com/button/beep-07.wav" type="audio/wav">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentNode;
+                item.classList.toggle('active');
+            });
+        });
+
+        // File Upload Display
+        document.getElementById('file').addEventListener('change', function(e) {
+            const fileName = e.target.files[0] ? e.target.files[0].name : 'No file chosen';
+            document.getElementById('file-name').textContent = fileName;
+        });
+
+        // Contact Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! We will get back to you soon.');
+            this.reset();
+            document.getElementById('file-name').textContent = 'No file chosen';
+        });
+
+        // Newsletter Form Submission
+        document.querySelector('.newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for subscribing to our newsletter!');
+            this.reset();
+        });
+
+        // Chatbot Toggle
+        document.getElementById('chatbotToggle').addEventListener('click', function() {
+            const chatbot = document.getElementById('chatbot');
+            chatbot.style.display = chatbot.style.display === 'flex' ? 'none' : 'flex';
+        });
+
+        document.querySelector('.chatbot-close').addEventListener('click', function() {
+            document.getElementById('chatbot').style.display = 'none';
+        });
+
+        // Chatbot Functionality
+        document.getElementById('chatbotSend').addEventListener('click', sendMessage);
+        document.getElementById('chatbotInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+
+        function sendMessage() {
+            const input = document.getElementById('chatbotInput');
+            const message = input.value.trim();
+            
+            if (message) {
+                // Add user message
+                addMessage(message, 'user');
+                input.value = '';
+                
+                // Simulate bot response after a delay
+                setTimeout(() => {
+                    const botResponse = getBotResponse(message);
+                    addMessage(botResponse, 'bot');
+                }, 1000);
+            }
+        }
+
+        function addMessage(text, sender) {
+            const messagesContainer = document.getElementById('chatbotMessages');
+            const messageElement = document.createElement('div');
+            messageElement.classList.add('message', `${sender}-message`);
+            messageElement.textContent = text;
+            messagesContainer.appendChild(messageElement);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        function getBotResponse(message) {
+            const lowerMessage = message.toLowerCase();
+            
+            if (lowerMessage.includes('hello') || lowerMessage.includes('hi')) {
+                return "Hello! How can I assist you with your electrical needs today?";
+            } else if (lowerMessage.includes('service') || lowerMessage.includes('what do you do')) {
+                return "We offer electrical repairs, maintenance, electric fence installation, lights installation, CCTV installation, token services, and free quotations.";
+            } else if (lowerMessage.includes('contact') || lowerMessage.includes('how to reach')) {
+                return "You can reach us at +254 746 565 179 or email kelvinkaranja@gmail.com. Our office is in Nyahururu CBD.";
+            } else if (lowerMessage.includes('price') || lowerMessage.includes('cost')) {
+                return "Our pricing varies based on the service needed. We offer free quotations - would you like us to provide one for your specific needs?";
+            } else if (lowerMessage.includes('emergency') || lowerMessage.includes('urgent')) {
+                return "We offer 24/7 emergency services. Call us immediately at +254 746 565 179 for urgent electrical issues.";
+            } else if (lowerMessage.includes('hours') || lowerMessage.includes('open')) {
+                return "Our business hours are Monday-Friday 8AM-6PM, Saturday 9AM-4PM, with 24/7 emergency services available.";
+            } else if (lowerMessage.includes('location') || lowerMessage.includes('where')) {
+                return "We are located in Nyahururu CBD, Kenya. We serve Nyahururu and the surrounding areas.";
+            } else {
+                return "I'm here to help with information about our electrical services. Feel free to ask about specific services, pricing, or how to request a quote.";
+            }
+        }
+
+        // Dynamic Quotes
+        const quotes = [
+            { text: "Powering your world with safety and efficiency", author: "Triple K Electricals" },
+            { text: "Your trusted partner for all electrical solutions", author: "Triple K Electricals" },
+            { text: "Quality electrical work you can trust", author: "Triple K Electricals" },
+            { text: "Brightening lives with reliable electrical services", author: "Triple K Electricals" },
+            { text: "Safety first in every wire we connect", author: "Triple K Electricals" }
+        ];
+
+        let quoteIndex = 0;
+        
+        function changeQuote() {
+            const quoteElement = document.getElementById('dynamic-quote');
+            const authorElement = document.getElementById('quote-author');
+            
+            quoteIndex = (quoteIndex + 1) % quotes.length;
+            
+            quoteElement.textContent = `"${quotes[quoteIndex].text}"`;
+            authorElement.textContent = `- ${quotes[quoteIndex].author}`;
+        }
+        
+        // Change quote every 50 seconds
+        setInterval(changeQuote, 50000);
+
+        // Modal Functionality
+        const termsModal = document.getElementById('termsModal');
+        const privacyModal = document.getElementById('privacyModal');
+        const termsBtn = document.getElementById('termsBtn');
+        const privacyBtn = document.getElementById('privacyBtn');
+        const footerTermsBtn = document.getElementById('footerTermsBtn');
+        const footerPrivacyBtn = document.getElementById('footerPrivacyBtn');
+        const termsClose = document.getElementById('termsClose');
+        const privacyClose = document.getElementById('privacyClose');
+
+        termsBtn.addEventListener('click', () => {
+            termsModal.style.display = 'block';
+        });
+
+        privacyBtn.addEventListener('click', () => {
+            privacyModal.style.display = 'block';
+        });
+
+        footerTermsBtn.addEventListener('click', () => {
+            termsModal.style.display = 'block';
+        });
+
+        footerPrivacyBtn.addEventListener('click', () => {
+            privacyModal.style.display = 'block';
+        });
+
+        termsClose.addEventListener('click', () => {
+            termsModal.style.display = 'none';
+        });
+
+        privacyClose.addEventListener('click', () => {
+            privacyModal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === termsModal) {
+                termsModal.style.display = 'none';
+            }
+            if (e.target === privacyModal) {
+                privacyModal.style.display = 'none';
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.querySelector('.nav-menu').classList.remove('active');
+                }
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 4px 10px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+                header.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
+            }
+        });
+
+        // Audio control (optional - could be triggered by user action)
+        // document.addEventListener('click', function() {
+        //     const audio = document.getElementById('backgroundAudio');
+        //     if (audio.paused) {
+        //         audio.play().catch(e => console.log('Audio play failed:', e));
+        //     }
+        // });
+    </script>
+</body>
+</html>
